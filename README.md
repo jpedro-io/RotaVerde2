@@ -4,10 +4,6 @@ Aplicativo desktop em **Java + JavaFX** para o tópico **C.2 (Reservas e Alugué
 de **Estruturas de Dados** — Grupo C.2, Bacharelado em Sistemas de Informação,
 IFBA Campus Vitória da Conquista.
 
-O projeto implementa fielmente o relatório entregue: as mesmas entidades, as mesmas operações e
-as mesmas estruturas de dados (lista dinâmica, fila FIFO e fila de prioridade), agora com
-persistência no **Neon (PostgreSQL)** e interface baseada no protótipo do Figma.
-
 ---
 
 ## 1. O que o app faz
