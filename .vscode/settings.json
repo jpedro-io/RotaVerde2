@@ -1,0 +1,9 @@
+{
+  "java.configuration.updateBuildConfiguration": "automatic",
+  "java.compile.nullAnalysis.mode": "disabled",
+  "java.format.settings.profile": "GoogleStyle",
+  "maven.executable.preferMavenWrapper": true,
+  "files.encoding": "utf8",
+  "files.autoGuessEncoding": true,
+  "editor.tabSize": 4
+}

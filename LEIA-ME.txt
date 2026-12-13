@@ -1,0 +1,16 @@
+=============================================================
+RotaVerde · Sistema de Gerenciamento de Aluguel de Veiculos
+Estruturas de Dados · Grupo C.2 · IFBA Campus Vitoria da Conquista
+=============================================================
+
+1) RODAR AGORA (so precisa do JDK 21: https://adoptium.net)
+   java -jar dist\rotaverde-1.0.0.jar
+   ou: duplo clique em dist\rodar.bat
+
+   Abre em MODO DEMONSTRACAO (banco em memoria ja preenchido). Nada a configurar.
+
+   Contas (senha 123456):
+     Cliente    -> marina.duarte@email.com
+     Atendente  -> atendente@rotaverse.com
+     Gestao     -> gestao@rotaverse.com
+

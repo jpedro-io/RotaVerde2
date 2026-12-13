@@ -1,0 +1,34 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "java",
+      "name": "RotaVerde (modo demonstração)",
+      "request": "launch",
+      "mainClass": "br.edu.ifba.rotaverse.Launcher",
+      "projectName": "rotaverde",
+      "console": "internalConsole"
+    },
+    {
+      "type": "java",
+      "name": "RotaVerde (Neon)",
+      "request": "launch",
+      "mainClass": "br.edu.ifba.rotaverse.Launcher",
+      "projectName": "rotaverde",
+      "console": "internalConsole",
+      "env": {
+        "ROTAVERDE_DB_URL": "jdbc:postgresql://ep-flat-silence-b6dt5ujx-pooler.c-2.sa-east-1.aws.neon.tech/neondb?sslmode=require",
+        "ROTAVERDE_DB_USER": "neondb_owner",
+        "ROTAVERDE_DB_PASSWORD": "npg_SkW1omEH5swi"
+      }
+    },
+    {
+      "type": "java",
+      "name": "Teste do núcleo (FluxoTeste)",
+      "request": "launch",
+      "mainClass": "br.edu.ifba.rotaverse.dev.FluxoTeste",
+      "projectName": "rotaverde",
+      "console": "internalConsole"
+    }
+  ]
+}

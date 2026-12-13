@@ -1,0 +1,51 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "1 · Rodar o app (Maven)",
+      "type": "shell",
+      "command": "./mvnw javafx:run",
+      "windows": { "command": ".\\mvnw.cmd javafx:run" },
+      "problemMatcher": [],
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "2 · Rodar sem Maven (javac)",
+      "type": "shell",
+      "command": "./compilar.sh",
+      "windows": { "command": "compilar.bat" },
+      "problemMatcher": ["$javac"],
+      "presentation": { "reveal": "always", "panel": "dedicated" }
+    },
+    {
+      "label": "3 · Rodar o JAR pronto",
+      "type": "shell",
+      "command": "java -jar dist/rotaverde-1.0.0.jar",
+      "problemMatcher": []
+    },
+    {
+      "label": "4 · Gerar o JAR (mvnw clean package)",
+      "type": "shell",
+      "command": "./mvnw clean package -DskipTests",
+      "windows": { "command": ".\\mvnw.cmd clean package -DskipTests" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always" }
+    },
+    {
+      "label": "5 · Teste do núcleo (FluxoTeste)",
+      "type": "shell",
+      "command": "java -cp dist/rotaverde-1.0.0.jar br.edu.ifba.rotaverse.dev.FluxoTeste",
+      "windows": { "command": "java -cp dist\\rotaverde-1.0.0.jar br.edu.ifba.rotaverse.dev.FluxoTeste" },
+      "problemMatcher": [],
+      "presentation": { "reveal": "always" }
+    },
+    {
+      "label": "6 · Capturar as telas (PNG)",
+      "type": "shell",
+      "command": "./mvnw -q compile && java -cp target/classes:$(./mvnw -q dependency:build-classpath -Dmdep.outputFile=/dev/stdout) br.edu.ifba.rotaverse.dev.Captura",
+      "problemMatcher": [],
+      "presentation": { "reveal": "always" }
+    }
+  ]
+}
